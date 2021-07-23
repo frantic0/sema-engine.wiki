@@ -1,5 +1,3 @@
-# Installing Build Dependencies
-
 In order to build the engine, a number of dependencies need to be installed.
 
 ## Cheerp Installation
