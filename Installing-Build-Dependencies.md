@@ -26,6 +26,8 @@ Packages you need to have installed before building _cheerp_.
 
 Once these packages are installed follow the [instructions](https://github.com/leaningtech/cheerp-meta/wiki/Linux-build-instructions) step by step. You will need ~1GB space to clone all the github repositories required to install cheerp.
 
+When compiling from source warnings may appear. These can generally be ignored, however errors obviously indicate something is wrong. If this occurs, make sure you have followed each step in the [instructions](https://github.com/leaningtech/cheerp-meta/wiki/Linux-build-instructions) exactly and that each of the required dependencies listed above are correctly installed.
+
 
 ## Emscripten Installation
 
