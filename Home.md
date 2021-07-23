@@ -1,3 +1,7 @@
-Welcome to the sema-engine wiki!
+# Welcome to the sema-engine wiki!
 
-Learn about the *sema-engine* API here!
+## Getting started
+- [Installing Build Dependencies](https://github.com/frantic0/sema-engine/wiki/Installing-Build-Dependencies)
+
+## Learn about the *sema-engine* API here!
+- _coming soon..._
