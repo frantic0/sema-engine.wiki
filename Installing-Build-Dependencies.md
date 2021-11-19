@@ -21,6 +21,7 @@ Packages you need to have installed before building _cheerp_.
 - ninja
 - cmake
 - clang
+- gcc
 
 Once these packages are installed follow the [instructions](https://github.com/leaningtech/cheerp-meta/wiki/Linux-build-instructions) step by step. You will need ~1GB space to clone all the github repositories required to install cheerp.
 
